@@ -54,7 +54,7 @@ jobs:
       - name: Checkout Code (to access configs/)
         uses: actions/checkout@v7
         with:
-          ref: devices
+          ref: devices_test
           sparse-checkout: |
             configs/
           sparse-checkout-cone-mode: false
